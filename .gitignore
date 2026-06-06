@@ -1,0 +1,17 @@
+build*
+.vscode/
+.vs/
+x64/
+Debug/
+Release/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.slnx
+*.dir/
+*.txt
+Renderer/dep_/
